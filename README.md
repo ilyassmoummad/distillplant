@@ -1,4 +1,4 @@
-# Energy-Efficient Plant Monitoring via Knowledge Distillation (arXiv 2026)
+# Energy-Efficient Plant Monitoring via Knowledge Distillation (ICPR GREEN-PR 2026)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2604.27178-b31b1b.svg)](https://arxiv.org/abs/2604.27178)
 
